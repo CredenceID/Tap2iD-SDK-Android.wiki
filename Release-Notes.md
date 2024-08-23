@@ -4,7 +4,7 @@
 #### Version No: 1.0.0
 
 ### Available Features
-1. **mDL Credential Reading and Authentication:** The SDK can read and authenticate mobile driver's license (mDL) credentials <\br>
+1. **mDL Credential Reading and Authentication:** The SDK can read and authenticate mobile driver's license (mDL) credentials
 2. **QR Code Engagement and BLE Data Transfer:** The SDK supports QR code scanning and Bluetooth Low Energy (BLE) data transfer
 3. **Age and ID Verification:** The SDK supports profiles for age verification and ID checks.
 4. **Transaction Logging and Error Reporting:** The SDK offers basic transaction logging and error reporting to the [Verify with Credence](https://verify.credenceid.com/) portal.
