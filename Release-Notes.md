@@ -1,7 +1,7 @@
 # Tap2iD SDK for Android - Release Notes
 ---
-### Release Date: 23 Aug 2024
-### Version No: 1.0.0
+#### Release Date: 23 Aug 2024
+#### Version No: 1.0.0
 
 ### Available Features
 1. **mDL Credential Reading and Authentication:** The SDK can read and authenticate mobile driver's license (mDL) credentials <\br>
