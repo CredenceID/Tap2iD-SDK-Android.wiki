@@ -1,6 +1,3 @@
-### Step by Step Instructions to Generate License Key
----
-
 **Step 1: Visit the Verify with Credence Website**
 <br>Open your web browser and go to [Verify with Credence](https://verify.credenceid.com/)
 
