@@ -28,7 +28,7 @@ Check your email for a link to reset your VwC account password.
 
 
 **Step 5: Login**  
-Navigate to the [Login](https://midqa.credenceid.com/) page and enter your email ID and password.
+Navigate to the [Login](https://verify.credenceid.com/) page and enter your email ID and password.
 
 ![image](https://github.com/user-attachments/assets/fae9277d-c7ee-462c-9270-cd6d74882e39)
 <br>
