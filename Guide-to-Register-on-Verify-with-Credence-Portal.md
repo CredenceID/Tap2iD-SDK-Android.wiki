@@ -23,7 +23,7 @@ Click [Forgot Password](https://verify.credenceid.com/forgotPassword) to reset y
 **Step 4: Reset Password**
 Check your email for a link to reset your VwC account password.  
 
-![Reset Password](Images/Reset_Password_Email.png)
+![image](https://github.com/user-attachments/assets/b90dd75a-42f1-4a4d-a615-158a33fe2fa0)
 <br>
 
 
