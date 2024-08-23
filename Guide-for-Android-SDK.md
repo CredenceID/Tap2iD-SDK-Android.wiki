@@ -1,6 +1,4 @@
-# Tap2iD SDK for Android 
-
-## Introduction
+### Introduction
 The Tap2iD SDK is based on the ISO/IEC 18013-5:2021 standard which establishes an interoperable digital representation for mobile based credentials such as mobile drivers licenses (mDL). 
 
 ### Public APIs for SDK
