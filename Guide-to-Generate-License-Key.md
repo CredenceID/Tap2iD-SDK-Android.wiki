@@ -5,10 +5,10 @@
 <br>Open your web browser and go to [Verify with Credence](https://verify.credenceid.com/)
 
 **Step 2: Register for an Account (_skip this step if you have already registered_)**
-<br>Follow the [guide](https://github.com/CredenceID/Tap2iDVerifySDKs/blob/main/Guide_to_Register_on_VwC.md) to register for an account
+<br>Follow the [guide](https://github.com/CredenceID/Tap2iD-SDK-Android/wiki/Guide-to-Register-on-Verify-with-Credence-Portal) to register for an account
 
 **Step 3: Sign-in to Verify with Credence Portal**
-<br>Navigate to the [Verify with Credence](https://midqa.credenceid.com/) Portal and log in using your credentials.
+<br>Navigate to the [Verify with Credence](https://verify.credenceid.com/) Portal and log in using your credentials.
 
 ![image](https://github.com/user-attachments/assets/693ced3b-f62b-4227-a361-547b593524aa)
 
