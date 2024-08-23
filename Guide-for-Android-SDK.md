@@ -1,11 +1,11 @@
 ### Introduction
-The Tap2iD SDK is based on the ISO/IEC 18013-5:2021 standard which establishes an interoperable digital representation for mobile based credentials such as mobile drivers licenses (mDL). 
+The Tap2iD SDK is based on the ISO/IEC 18013-5:2021 standard which establishes an interoperable digital representation for mobile based credentials such as mobile drivers licenses (mDL)
 
 ### Public APIs for SDK
 
 #### Step 1: SDK Initialization 
- * Initializes the Tap2iD SDK with the provided configuration.
- * @param config The SDK configuration specifying initialization parameters.
+ * Initializes the Tap2iD SDK with the provided configuration
+ * @param config The SDK configuration specifying initialization parameters
  * @param initSdkListener Listener to get success and failure events for initialization of SDK
 
 suspend fun initSdk(config: SdkConfig, initSdkCallbackListener: InitSdkCallbackListener)
@@ -24,9 +24,9 @@ suspend fun initSdk(config: SdkConfig, initSdkCallbackListener: InitSdkCallbackL
 
 
 #### Step 2: Verify MDoc
- * Suspended function to verify Mdoc using the provided engagement configuration.
+ * Suspended function to verify Mdoc using the provided engagement configuration
  * This method should be called from a Coroutine Scope
- * @param engagementConfig Configuration object that encapsulates settings for engagement features, such as QR code and NFC configurations.
+ * @param engagementConfig Configuration object that encapsulates settings for engagement features, such as QR code and NFC configurations
  * @param mdocVerificationListener listener to provide updates for success and failure of each stage of mDL
 suspend fun verifyMdoc(engagementConfig: EngagementConfig, mDocVerificationListener: MdocVerificationListener)
 
