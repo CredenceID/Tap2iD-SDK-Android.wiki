@@ -1,5 +1,3 @@
-# Step-by-Step Instructions to Register on VwC Portal
----
 **Step 1: Visit the Verify with Credence Website**
 Open your web browser and go to [Verify with Credence](https://verify.credenceid.com/registration).
 <br>
