@@ -4,15 +4,14 @@
 #### Version No: 1.0.0
 
 #### Available Features
-1. The SDK can read and authenticate mDL credentials </br>
-2. The SDK supports QR code engagement and BLE data transfer </br>
-3. The SDK supports age check and ID check profiles </br>
-4. The SDK supports basic transaction logging and error reporting to [Verify with Credence](https://verify.credenceid.com) portal </br>
-5. Integrates license key management using [Verify with Portal](https://verify.credenceid.com)
-6. The SDK is interoperable with major government issued wallets including CA-DMV, Louisiana,
-   ## add others from website
+1. mDL Credential Reading and Authentication: The SDK can read and authenticate mobile driver's license (mDL) credentials <\br>
+2. QR Code Engagement and BLE Data Transfer: The SDK supports QR code scanning and Bluetooth Low Energy (BLE) data transfer
+3. Age and ID Verification: The SDK supports profiles for age verification and ID checks.
+4. Transaction Logging and Error Reporting: The SDK offers basic transaction logging and error reporting to the [Verify with Credence](https://verify.credenceid.com/) portal.
+5. License Key Management: The SDK integrates with the [Verify with Credence Portal](https://verify.credenceid.com/) for license key management.
+6. Wallet Interoperability: The SDK is compatible with major government-issued wallets, including those from California, Colorado, Utah, Georgia, Arizona, Maryland, Queensland, Louisiana, Ohio, and New York.
 
 #### Upcoming Features
-1. Support for NFC Engagement
-2. Support for reading physical driving license using PDF417
-3. Continue wallet interoperability
+1. NFC Engagement: NFC Engagement Support
+2. Physical License Reading: Enabling the reading of physical driver's licenses using PDF417 barcodes
+3. Wallet Interoperability: Expanding compatibility with various digital wallets
