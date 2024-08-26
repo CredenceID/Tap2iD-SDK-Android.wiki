@@ -17,7 +17,7 @@ dependencyResolutionManagement {
         maven(url = "https://jitpack.io")
 
         maven {
-            url = uri("http://nexus.credenceid.com/repository/credenceid-sdk-group/")
+            url = uri("https://nexus.credenceid.com/repository/credenceid-sdk-group/")
         }
     }
 }
