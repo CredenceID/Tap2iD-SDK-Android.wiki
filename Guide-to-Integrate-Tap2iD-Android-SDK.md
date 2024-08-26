@@ -3,6 +3,7 @@
 - **Android Studio Version**: Koala 2024.1.1
 - **JDK Version**: 17.0.7
 - **Gradle Wrapper**: `gradle-8.4-bin.zip`
+- **Minimum OS Version** : Android 10
 
 ### Step 1: Add the Nexus Repository Dependency
 Add the Nexus repository to the settings.gradle file of your project:
