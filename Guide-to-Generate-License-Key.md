@@ -12,7 +12,8 @@
 **Step 4: Navigate to Account Settings**
 <br>Once logged in, go to the options menu on the left side. Select _Account Settings_ and then click on the _SDK Key Management_ tab
 
-![SDK landing page](https://github.com/user-attachments/assets/91486997-bc3c-4483-aa6f-e54cc78260d7)
+![SDK landing page](https://github.com/user-attachments/assets/0cd04713-36eb-476a-9a39-c4b968746f99)
+
 
 
 **Step 5: Start the Key Generation Process**
@@ -23,13 +24,14 @@
 <br> - Only unique package names will be accepted
 <br> - Two apps with same pacakge name under one account are not accepted
 
-![Generate key popup](https://github.com/user-attachments/assets/076b89ac-c09e-4aa5-afe0-27de9fadc957)
+![Generate key popup](https://github.com/user-attachments/assets/579db527-9de5-4c56-be96-3fe225bbab30)
+
 
 
 **Step 7: Generate License Key**
 <br>Once you complete the key generation process successfully your license key will be displayed on the screen. Copy and securely store this key, as you will need it to activate the SDK in your application
 
-![Key generated page](https://github.com/user-attachments/assets/6f1980bc-9a51-46cd-84d9-39058f70f67c)
+![Key generated page](https://github.com/user-attachments/assets/2255dfce-3612-4f1c-8c01-3fd7da604450)
 
 
 <br>Congratulations! Your SDK key is now ready. Use this key to activate the **Tap2iD SDK** in your application following the integration guide
