@@ -35,4 +35,20 @@ suspend fun verifyMdoc(engagementConfig: EngagementConfig, mDocVerificationListe
 | Parameter                    | Description   |
 | ---------------------------  | ------------- |
 | engagementConfig             | data class EngagementConfig( <br> val qrConfig: QrConfig? = null, <br>  val nfcConfig: NfcConfig? = null, <br> ) <br> <br> //nfcConfig <br> data class NfcConfig(val activity: Activity) <br> //qrConfig <br>  data class QrConfig(val mDocString: String) |
-| mdocVerificationListener     |fun onVerificationStageStarted(stage: VerificationStage) <br> fun onVerificationStageError(stage: VerificationStage, error: Throwable) |
+| mdocVerificationListener     |fun onVerificationStageStarted(stage: VerificationStage) <br> fun onVerificationStageError(stage: VerificationStage, error: Throwable)<br>fun onVerificationStageCompleted(stage: VerificationStage)<br>fun onVerificationCompleted(mdocAttributes: MdocAttributes, validationResult: ValidationResult) |
+
+Issuer verification and certificate validation result can be obtained from below method in the mdocVerificationListener 
+
+```
+fun onVerificationCompleted(mdocAttributes: MdocAttributes, validationResult: ValidationResult)
+```
+Where validation result will have below params
+```
+data class ValidationResult(
+    val isIssuerSignedAuthenticated: Boolean,
+    val isDeviceSignedAuthenticated: Boolean,
+    val issuerInfo : String,
+    val isIssuerVerified : Boolean,
+    val isMsoSigned : Boolean,
+)
+```
