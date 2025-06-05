@@ -49,5 +49,6 @@ data class ValidationResult(
     val issuerInfo : String,
     val isIssuerVerified : Boolean,
     val isMsoSigned : Boolean,
+    val validationErrors: MutableSet<Throwable>? = mutableSetOf<Throwable>(),
 )
 ```
