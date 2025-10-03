@@ -13,8 +13,14 @@ Click the Google or Apple icon to sign up using your existing account <br>
 **(Note: If you use Google or Apple, you can skip the email confirmation step)** <br>
 
 
+
+
+
+
 **Step 3: Email Confirmation (manual email only)**
 If you registered using your email address, check your inbox for a confirmation email and click the provided link to verify your account.<br>
+
+<img width="808" height="444" alt="image" src="https://github.com/user-attachments/assets/a3fbbcb5-99ee-4b1d-864a-e38df3998a0b" />
 
 
 
