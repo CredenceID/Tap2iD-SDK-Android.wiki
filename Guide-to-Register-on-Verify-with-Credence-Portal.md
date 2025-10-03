@@ -1,13 +1,14 @@
 **Step 1: Visit the Verify with Credence Website**
-Open your web browser and go to [Verify with Credence](https://verify.credenceid.com/registration)
+Open your web browser and go to [Verify with Credence](https://verify.credenceid.com)
 <br>
 
 
 **Step 2: Register for an Account** 
-Fill out the following form to register for an account
-**Use the campaign code "IDinWalletCA"**  
+Enter your email to sign up
 
-![image](https://github.com/user-attachments/assets/5f3d4552-5c44-463b-b767-f7019ec1aeb5)
+
+<img width="1126" height="602" alt="image" src="https://github.com/user-attachments/assets/c2e71f19-e269-439d-984a-24e2c47aca34" />
+
 <br>
 
 
