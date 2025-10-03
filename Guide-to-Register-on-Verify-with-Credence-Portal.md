@@ -1,38 +1,53 @@
-**Step 1: Visit the Verify with Credence Website**
-Open your web browser and go to [Verify with Credence](https://verify.credenceid.com)
+Step 1: Visit the Verify with Credence Website<br>
+Open your web browser and go to [Verify with Credence](https://verify.credenceid.com/)
 <br>
-
-
-**Step 2: Register for an Account** 
-Enter your email
-
-
-<img width="1061" height="554" alt="image" src="https://github.com/user-attachments/assets/a9c1aef2-755d-4c8f-adf7-e0f7c0a7b14b" />
-
 
 <br>
 
+Step 2: Choose a Sign Up Method<br>
 
-**Step 3: Set the Password**
-Click [Forgot Password](https://verify.credenceid.com/forgotPassword) to reset your password
+Enter your email address in the field provided, or<br>
 
-![image](https://github.com/user-attachments/assets/fac21956-a6bb-45a7-9723-b20ae65180ac)
+Click the Google or Apple icon to sign up using your existing account.<br>
+
+🔹 If you use Google or Apple, you can skip the email confirmation step.<br>
+
 <br>
 
+Step 3: Email Confirmation (manual email only)<br>
+If you registered using your email address, check your inbox for a confirmation email and click the provided link to verify your account.<br>
 
-**Step 4: Reset Password**
-Check your email for a link to reset your VwC account password 
-
-![image](https://github.com/user-attachments/assets/b90dd75a-42f1-4a4d-a615-158a33fe2fa0)
 <br>
 
+Step 4: Enter Business Details<br>
+Provide the required business or organization information.<br>
 
-**Step 5: Login**  
-Navigate to the [Login](https://verify.credenceid.com/) page and enter your email ID and password
-
-![image](https://github.com/user-attachments/assets/fae9277d-c7ee-462c-9270-cd6d74882e39)
 <br>
 
-That's it. You are all set!
+Step 5: Enter Personal Details<br>
+Fill in your personal information as requested.<br>
 
-<br> :envelope: For any issues or further assistance, please contact our support team at support@credenceid.com.
+<br>
+
+Step 6: Set Your Password<br>
+Create a secure password and confirm it to secure your account.<br>
+
+<br>
+
+Step 7: (Optional) Upload Logo<br>
+You may upload your business or organization logo to personalize your account.<br>
+
+<br>
+
+Final Step: Login<br>
+Once your account is created, navigate to the [Login Page](https://verify.credenceid.com/)
+ and sign in with your chosen method.<br>
+
+<br>
+
+🎉 That’s it — your account setup is complete!<br>
+
+<br>
+
+:envelope: For any issues or further assistance, please contact our support team at support@credenceid.com
+.<br>
