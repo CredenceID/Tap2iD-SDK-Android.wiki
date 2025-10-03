@@ -4,11 +4,10 @@ Open your web browser and go to [Verify with Credence](https://verify.credenceid
 
 
 **Step 2: Register for an Account** 
-Enter your email to sign up
+Enter your email
 
 
 <img width="1061" height="554" alt="image" src="https://github.com/user-attachments/assets/a9c1aef2-755d-4c8f-adf7-e0f7c0a7b14b" />
-
 
 
 <br>
