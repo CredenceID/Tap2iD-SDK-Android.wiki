@@ -7,12 +7,13 @@
 **Step 3: Sign-in to Verify with Credence Portal**
 <br>Navigate to the [Verify with Credence](https://verify.credenceid.com/) Portal and log in using your credentials
 
-![image](https://github.com/user-attachments/assets/693ced3b-f62b-4227-a361-547b593524aa)
+<img width="523" height="548" alt="image" src="https://github.com/user-attachments/assets/d6d6c987-f3bd-4c25-b133-a05ddea06ebb" />
 
-**Step 4: Navigate to Account Settings**
-<br>Once logged in, go to the options menu on the left side. Select _Account Settings_ and then click on the _SDK Key Management_ tab
 
-![SDK landing page](https://github.com/user-attachments/assets/0cd04713-36eb-476a-9a39-c4b968746f99)
+
+**Step 4: Navigate to Account Settings** 
+<br>
+<img width="1920" height="623" alt="image" src="https://github.com/user-attachments/assets/fba29f30-7c39-472c-8fcb-4c85ef5a78f6" />
 
 
 
@@ -24,14 +25,17 @@
 <br> - Only unique package names will be accepted
 <br> - Two apps with same pacakge name under one account are not accepted
 
-![Generate key popup](https://github.com/user-attachments/assets/579db527-9de5-4c56-be96-3fe225bbab30)
+<img width="416" height="455" alt="image" src="https://github.com/user-attachments/assets/d3549c21-2816-482c-b7a6-7b1655c1a01b" />
+
 
 
 
 **Step 7: Generate License Key**
 <br>Once you complete the key generation process successfully your license key will be displayed on the screen. Copy and securely store this key, as you will need it to activate the SDK in your application
 
-![Key generated page](https://github.com/user-attachments/assets/2255dfce-3612-4f1c-8c01-3fd7da604450)
+<img width="1703" height="246" alt="image" src="https://github.com/user-attachments/assets/105ccf05-2e33-464d-b1d2-9a4012bfd5c7" />
+
+
 
 
 <br>Congratulations! Your SDK key is now ready. Use this key to activate the **Tap2iD SDK** in your application following the integration guide
