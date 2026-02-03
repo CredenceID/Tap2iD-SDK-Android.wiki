@@ -25,7 +25,8 @@
 <br> - Only unique package names will be accepted
 <br> - Two apps with same pacakge name under one account are not accepted
 
-<img width="416" height="455" alt="image" src="https://github.com/user-attachments/assets/d3549c21-2816-482c-b7a6-7b1655c1a01b" />
+<img width="1632" height="535" alt="image" src="https://github.com/user-attachments/assets/0bcbd69e-0112-4e28-b258-c80791787222" />
+
 
 
 
@@ -33,7 +34,8 @@
 **Step 7: Generate License Key**
 <br>Once you complete the key generation process successfully your license key will be displayed on the screen. Copy and securely store this key, as you will need it to activate the SDK in your application
 
-<img width="1703" height="246" alt="image" src="https://github.com/user-attachments/assets/105ccf05-2e33-464d-b1d2-9a4012bfd5c7" />
+<img width="1601" height="426" alt="image" src="https://github.com/user-attachments/assets/63fc8307-379a-4dfd-851a-bca48a25f8de" />
+
 
 
 
