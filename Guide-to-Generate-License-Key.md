@@ -13,7 +13,7 @@
 
 **Step 4: Navigate to Account Settings** 
 <br>
-<img width="1591" height="505" alt="Account Settings" src="https://github.com/user-attachments/assets/0fc554dd-1680-46cd-9335-0565913af9fa" />
+<img width="2191" height="505" alt="Account Settings" src="https://github.com/user-attachments/assets/0fc554dd-1680-46cd-9335-0565913af9fa" />
 
 
 
