@@ -36,7 +36,8 @@
 **Step 7: Generate License Key**
 <br>Once you complete the key generation process successfully your license key will be displayed on the screen. Copy and securely store this key, as you will need it to activate the SDK in your application
 
-<img width="1632" height="386" alt="image" src="https://github.com/user-attachments/assets/d22bacfb-f456-4dee-b32b-23997b63f97c" />
+<img width="1632" height="386" alt="Key generated" src="https://github.com/user-attachments/assets/1d16193a-3bed-419b-ae13-3dd0979452e6" />
+
 
 
 
