@@ -13,7 +13,8 @@
 
 **Step 4: Navigate to Account Settings** 
 <br>
-<img width="1920" height="623" alt="image" src="https://github.com/user-attachments/assets/fba29f30-7c39-472c-8fcb-4c85ef5a78f6" />
+<img width="1662" height="372" alt="image" src="https://github.com/user-attachments/assets/d8dcc696-b9ce-4083-8f56-2783bd8ef2ca" />
+
 
 
 
@@ -25,7 +26,8 @@
 <br> - Only unique package names will be accepted
 <br> - Two apps with same pacakge name under one account are not accepted
 
-<img width="1632" height="535" alt="image" src="https://github.com/user-attachments/assets/0bcbd69e-0112-4e28-b258-c80791787222" />
+<img width="501" height="536" alt="image" src="https://github.com/user-attachments/assets/1ec6cfb1-ddcf-415e-a948-b0c6850f927b" />
+
 
 
 
@@ -34,7 +36,8 @@
 **Step 7: Generate License Key**
 <br>Once you complete the key generation process successfully your license key will be displayed on the screen. Copy and securely store this key, as you will need it to activate the SDK in your application
 
-<img width="1601" height="426" alt="image" src="https://github.com/user-attachments/assets/63fc8307-379a-4dfd-851a-bca48a25f8de" />
+<img width="1632" height="386" alt="image" src="https://github.com/user-attachments/assets/d22bacfb-f456-4dee-b32b-23997b63f97c" />
+
 
 
 
