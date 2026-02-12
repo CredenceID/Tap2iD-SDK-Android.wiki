@@ -1,8 +1,8 @@
 ## Prerequisites
 
-- **Android Studio Version**: Koala 2024.1.1
+- **Android Studio Version**: Otter 2 Feature Drop | 2025.2.2 Patch 1
 - **JDK Version**: 17.0.7
-- **Gradle Wrapper**: `gradle-8.4-bin.zip`
+- **Gradle Wrapper**: `gradle-8.14.3-bin.zip`
 - **Minimum OS Version** : Android 10
 
 ### Step 1: Add the Nexus Repository Dependency
@@ -29,7 +29,7 @@ Include the SDK dependency in the build.gradle file of your app module:
 
 ```groovy
 dependencies {
-    implementation("com.credenceid:tap2idSdk:1.0.3") 
+    implementation("com.credenceid:tap2idSdk:2.0.0") 
 }
 ```
 That's it. Sync the project and now you should be able to access Tap2iD Android SDK APIs.
