@@ -1,6 +1,6 @@
 ## Step 1. Register / Login on Verify with Credence Portal
 **Note:** If you are a new user, complete the registration steps below
-If you already have an account, log in using your existing registered email ID and proceed to Step 2 [Generate SDK Key](https://github.com/CredenceID/Tap2iD-SDK-iOS/wiki/SDK-Onboarding-Guide:-Portal-Registration-&-Key-Generation#step-2---generate-sdk-key)
+If you already have an account, log in using your existing registered email ID and proceed to Step 2 [Generate SDK Key](https://github.com/CredenceID/Tap2iD-SDK-Android/wiki/SDK-Onboarding-Guide:-Verify-with-Credence-Portal-Registration-&-Key-Generation#step-2---generate-sdk-key)
 <br>
 <br>
 
