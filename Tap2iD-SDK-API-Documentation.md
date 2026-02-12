@@ -231,20 +231,10 @@ Log.d("SDK", "Using Tap2iD SDK version: $version")
 - **Granular Lifecycle Events** – Track verification progress at each stage
 - **Detailed Error Reporting** – Actionable error messages for troubleshooting
 
----
-
-## Requirements
-
-- **Minimum SDK**: Android API 24 (Android 7.0)
-- **Kotlin**: 1.5+
-- **Coroutines**: Required for SDK initialization and verification
-
----
-
 ## Support
 
 For technical support, API keys, or questions:
 - Email: support@credenceid.com
 - Documentation: [developer.credenceid.com](https://developer.credenceid.com)
 
-*Copyright © 2024 CredenceID LLC - All Rights Reserved*
+*Copyright © 2026 CredenceID LLC - All Rights Reserved*
