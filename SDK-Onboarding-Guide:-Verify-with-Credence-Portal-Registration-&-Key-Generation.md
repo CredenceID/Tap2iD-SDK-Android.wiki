@@ -112,7 +112,7 @@ Once your account is created, navigate to the [Login Page](https://verify.creden
 
 
 ## Step 3 - Proceed to SDK Integration
-Once your SDK license key is generated, return to the [Main SDK documentation page](https://github.com/CredenceID/Tap2iD-SDK-Android) to
+Once your SDK license key is generated, return to the [Main SDK documentation page](https://github.com/CredenceID/Tap2iD-SDK-Android/wiki) to
 - Integrate the SDK into your application
 - Review integration guides and configuration details
 - Access release notes and version updates
