@@ -1,6 +1,6 @@
 # Welcome to the Tap2iD Android SDK Wiki
 
-Welcome to the official Tap2iD SDK documentation. This resource is designed to guide you through the process of integrating the Tap2iD SDK into your applications, from onboarding with CredenceID to generating licenses and utilizing the SDK’s full capabilities.
+Welcome to the official Tap2iD Android SDK documentation. This resource is designed to guide you through the process of integrating the Tap2iD SDK into your applications, from onboarding with CredenceID to generating licenses and utilizing the SDK’s full capabilities.
 
 ## Getting Started
 
