@@ -29,7 +29,7 @@ Include the SDK dependency in the build.gradle file of your app module:
 
 ```groovy
 dependencies {
-    implementation("com.credenceid:tap2idSdk:2.0.0") 
+    implementation("com.credenceid:tap2idSdk:2.2.0") 
 }
 ```
 That's it. Sync the project and now you should be able to access Tap2iD Android SDK APIs.
