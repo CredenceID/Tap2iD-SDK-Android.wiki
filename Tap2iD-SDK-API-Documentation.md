@@ -4,6 +4,8 @@
 
 Tap2iD SDK enables seamless verification of mobile credentials (mDL) based on the ISO/IEC 18013-5:2021 standard. Verify digital IDs through QR codes, NFC, or both with just a few lines of code.
 
+The SDK also verifies the **PDF417 barcode** on the back of a physical AAMVA driver's license, so a single integration covers both digital and physical identity documents.
+
 ---
 
 ## Getting Started
@@ -205,6 +207,105 @@ lifecycleScope.launch {
 
 ---
 
+### Step 3: Verify a PDF417 Barcode (Physical Driver's License)
+
+In addition to mobile credentials, the SDK verifies the **PDF417 barcode** on the back of a physical AAMVA driver's license / ID. Capture the raw barcode string — typically from a camera decode (ML Kit's `Barcode.FORMAT_PDF417`) or a hardware scanner — and pass it to `verifyPdf417`. An AAMVA payload starts with the compliance indicator `@`, which is a convenient way to route a scanned value to PDF417 rather than mDoc engagement.
+
+```kotlin
+suspend fun verifyPdf417(
+    request: Pdf417VerificationRequest
+): Pdf417VerificationResult
+```
+
+#### Parameters
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `request` | `Pdf417VerificationRequest` | Wraps the raw AAMVA PDF417 string |
+
+```kotlin
+data class Pdf417VerificationRequest(val pdf417Value: String)
+```
+
+#### Pdf417VerificationResult
+
+Unlike `verifyMdoc`, this is a single suspending call with no lifecycle listener — the result is returned directly.
+
+```kotlin
+data class Pdf417VerificationResult(
+    val verdict: PDF417Verdict,                   // REAL | FAKE | SUSPICIOUS | ERROR
+    val confidenceLevel: Int,                     // 0 - 100
+    val stateCode: String?,                       // e.g. "CA"; null if unparseable
+    val fields: Map<String, Any?>,                // ISO mDL attribute names -> values
+    val errors: List<PDF417ClassifierCode>,       // Failures (code < 5000)
+    val crypto: Pdf417CryptoVerification,         // Cryptographic authenticity
+    val warnings: List<PDF417ClassifierCode>,     // Non-fatal findings (code >= 5000)
+    val attestations: Pdf417Attestations          // Profile-driven attestations
+)
+
+enum class PDF417Verdict { REAL, FAKE, SUSPICIOUS, ERROR }
+
+data class PDF417ClassifierCode(val code: Int, val message: String)
+
+data class Pdf417CryptoVerification(
+    val authority: String,   // e.g. "CA_DMV", "NY_DMV", "VA_DMV"
+    val checked: Boolean,    // true when a signature check was evaluated
+    val verified: Boolean,   // true when the signature is valid
+    val detail: String?
+)
+
+data class Pdf417Attestations(
+    val documentExpired: Boolean = false,        // Expiry date is strictly before today
+    val ageAttestationPassed: Boolean? = null    // Holder meets configured minimum age; null if not requested
+)
+```
+
+> **Errors vs. warnings:** the SDK splits these into two separate lists, so you do not need to test code
+> ranges yourself. `PDF417ClassifierCode.WARNING_CODE_FLOOR` (5000) is the boundary: codes at or above it
+> are warnings, codes below it are errors.
+
+#### Example
+
+```kotlin
+lifecycleScope.launch {
+    try {
+        val result = Tap2iDSdk.verifyPdf417(Pdf417VerificationRequest(scannedBarcode))
+
+        Log.d(TAG, "Verdict: ${result.verdict} (${result.confidenceLevel}%) State: ${result.stateCode}")
+
+        // Cryptographic authenticity (supported issuing authorities: CA, NY, VA)
+        if (result.crypto.checked) {
+            val status = if (result.crypto.verified) "VERIFIED" else "NOT verified"
+            Log.d(TAG, "Crypto (${result.crypto.authority}): $status")
+        }
+
+        // Document-expiry attestation (evaluated when the active profile requests the expiry field)
+        if (result.attestations.documentExpired) {
+            Log.w(TAG, "Document is EXPIRED")
+        }
+
+        // Extracted fields (ISO mDL attribute names, e.g. family_name, given_name, birth_date)
+        result.fields.forEach { (key, value) -> Log.d(TAG, "$key: $value") }
+
+        result.errors.forEach { Log.e(TAG, "[${it.code}] ${it.message}") }
+        result.warnings.forEach { Log.w(TAG, "[${it.code}] ${it.message}") }
+    } catch (t: Throwable) {
+        // e.g. the native classifier is unavailable on a non-arm64 device
+        Log.e(TAG, "PDF417 verification failed", t)
+    }
+}
+```
+
+#### Notes
+
+- **The verdict is independent of expiry.** An authentic but expired card is still `REAL`; expiry is surfaced separately via `attestations.documentExpired`.
+- `PDF417Verdict.ERROR` is returned — rather than an exception thrown — for a blank or non-AAMVA payload, and when the SDK has not been initialized. Inspect `errors` for the reason (`1000` SDK not initialized, `1001` classification failed, `1002` no profile).
+- Cryptographic verification is only available for issuing authorities that publish signing keys (currently CA, NY and VA). For all other states `crypto.checked` is `false`, and the verdict rests on the classifier alone.
+- The PDF417 classifier ships inside the `tap2idSdk` artifact — no additional dependency is required.
+- The classifier uses native code and requires an **arm64** device.
+
+---
+
 ## Utility Methods
 
 ### Get SDK Version
@@ -225,6 +326,7 @@ Log.d("SDK", "Using Tap2iD SDK version: $version")
 ## Key Features
 
 - **ISO/IEC 18013-5:2021 Compliant** – Full standard compliance for mDL verification
+- **Physical ID Support** – AAMVA PDF417 barcode verification with cryptographic authenticity checks
 - **Multi-Modal Verification** – Support for QR codes, NFC, or both simultaneously
 - **Comprehensive Validation** – Issuer signatures, device signatures, and certificate chain validation
 - **Coroutine-Based API** – Modern async/await pattern for smooth integration
