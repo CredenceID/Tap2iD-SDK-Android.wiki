@@ -160,6 +160,36 @@
       <td>The tag is lost. Please hold the phone a little bit longer.</td>
     </tr>
     <tr>
+      <td>Device Engagement</td>
+      <td>134</td>
+      <td>Contactless reader disconnected</td>
+      <td>The contactless reader is not connected. Check the terminal and try again.</td>
+    </tr>
+    <tr>
+      <td>Device Engagement</td>
+      <td>135</td>
+      <td>Contactless reader busy</td>
+      <td>The contactless reader is in use by another app. Try again when it is free.</td>
+    </tr>
+    <tr>
+      <td>Device Engagement</td>
+      <td>136</td>
+      <td>Contactless reader adapter fault</td>
+      <td>The contactless reader adapter failed.</td>
+    </tr>
+    <tr>
+      <td>Device Engagement</td>
+      <td>137</td>
+      <td>Contactless reader timeout</td>
+      <td>The contactless reader did not answer in time. Tap and try again.</td>
+    </tr>
+    <tr>
+      <td>Device Engagement</td>
+      <td>138</td>
+      <td>Contactless reader invalid response</td>
+      <td>The contactless reader returned an invalid response; a response must end with SW1 SW2.</td>
+    </tr>
+    <tr>
       <td>Data Retrieval</td>
       <td>211</td>
       <td>Unable to initialize BLE</td>
@@ -350,6 +380,24 @@
       <td>333</td>
       <td>Consent denied for all attributes when no attribute is returned</td>
       <td>Please provide consent for sharing mDL data</td>
+    </tr>
+    <tr>
+      <td>Validation (PDF417)</td>
+      <td>439</td>
+      <td>PDF417 verdict: suspicious</td>
+      <td>SUSPICIOUS</td>
+    </tr>
+    <tr>
+      <td>Validation (PDF417)</td>
+      <td>440</td>
+      <td>PDF417 verdict: fake</td>
+      <td>FAKE</td>
+    </tr>
+    <tr>
+      <td>Validation (PDF417)</td>
+      <td>441</td>
+      <td>PDF417 verdict: classifier error</td>
+      <td>CLASSIFIER INTERNAL ERROR</td>
     </tr>
     <tr>
       <td>Validation</td>
